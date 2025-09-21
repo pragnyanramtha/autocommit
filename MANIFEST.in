@@ -1,0 +1,8 @@
+include README.md
+include DOCUMENTATION.md
+include LICENSE
+include QUICKSTART.md
+include autocommit/templates/*
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]
+recursive-exclude * *.orig
